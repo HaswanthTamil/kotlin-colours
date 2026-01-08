@@ -1,0 +1,109 @@
+{
+  "scopeName": "source.kotlin",
+  "name": "Kotlin Lite",
+  "patterns": [
+    { "include": "#declarations" },
+    { "include": "#control" },
+    { "include": "#variables" },
+    { "include": "#types" },
+    { "include": "#functions" },
+    { "include": "#nullable" },
+    { "include": "#strings" },
+    { "include": "#comments" },
+    { "include": "#numbers" }
+  ],
+  "repository": {
+
+    "declarations": {
+      "patterns": [
+        {
+          "name": "keyword.declaration.kotlin",
+          "match": "\\b(class|fun|object|interface|data|sealed|enum)\\b"
+        }
+      ]
+    },
+
+    "control": {
+      "patterns": [
+        {
+          "name": "keyword.control.kotlin",
+          "match": "\\b(if|else|for|while|do|when|return|break|continue|in|is|as|try|catch|finally|throw)\\b"
+        }
+      ]
+    },
+
+    "variables": {
+      "patterns": [
+        {
+          "name": "keyword.other.kotlin",
+          "match": "\\b(val|var)\\b"
+        }
+      ]
+    },
+
+    "types": {
+      "patterns": [
+        {
+          "name": "storage.type.kotlin",
+          "match": "\\b[A-Z][A-Za-z0-9_]*\\b"
+        },
+        {
+          "name": "constant.language.null.kotlin",
+          "match": "\\bnull\\b"
+        }
+      ]
+    },
+
+    "functions": {
+      "patterns": [
+        {
+          "name": "entity.name.function.kotlin",
+          "match": "\\b[a-zA-Z_][A-Za-z0-9_]*(?=\\s*\\()"
+        }
+      ]
+    },
+
+    "nullable": {
+      "patterns": [
+        {
+          "name": "keyword.operator.nullable.kotlin",
+          "match": "\\?"
+        }
+      ]
+    },
+
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.kotlin",
+          "begin": "\"",
+          "end": "\""
+        }
+      ]
+    },
+
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.kotlin",
+          "match": "//.*$"
+        },
+        {
+          "name": "comment.block.kotlin",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.kotlin",
+          "match": "\\b\\d+(\\.\\d+)?\\b"
+        }
+      ]
+    }
+
+  }
+}

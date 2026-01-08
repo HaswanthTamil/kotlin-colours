@@ -1,0 +1,65 @@
+{
+  "name": "Kotlin Lite Dark",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#1E1E1E",
+    "editor.foreground": "#D4D4D4",
+    "editorLineNumber.foreground": "#515151"
+  },
+  "tokenColors": [
+    {
+      "scope": "keyword.declaration.kotlin",
+      "settings": {
+        "foreground": "#61AFEF",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": "keyword.control.kotlin",
+      "settings": {
+        "foreground": "#BF81B8"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type.kotlin",
+        "entity.name.function.kotlin"
+      ],
+      "settings": {
+        "foreground": "#D1D8A5",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": "keyword.other.kotlin",
+      "settings": {
+        "foreground": "#7A7A7A",
+        "background": "#2A2A2A"
+      }
+    },
+    {
+      "scope": "string.quoted",
+      "settings": {
+        "foreground": "#98C379"
+      }
+    },
+    {
+      "scope": [
+        "storage.type.kotlin",
+        "constant.language.null.kotlin",
+        "keyword.operator.nullable.kotlin"
+      ],
+      "settings": {
+        "foreground": "#43AF98",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#7A7A7A",
+        "fontStyle": "italic"
+      }
+    }
+  ]
+}

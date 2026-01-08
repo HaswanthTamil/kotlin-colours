@@ -1,0 +1,36 @@
+{
+  "name": "kotlin-colours",
+  "displayName": "Kotlin Colours",
+  "description": "Colour coded kotlin code",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "kotlin-lite",
+        "aliases": ["Kotlin Lite"],
+        "extensions": [".kt"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "kotlin-lite",
+        "scopeName": "source.kotlin",
+        "path": "./syntaxes/kotlin-lite.tmLanguage.json"
+      }
+    ],
+    "themes": [
+      {
+        "label": "Kotlin Lite Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kotlin-lite-dark.json"
+      }
+    ]
+  }
+}
