@@ -3,18 +3,17 @@
   "displayName": "Kotlin Colours",
   "description": "Colour coded kotlin code",
   "version": "0.0.1",
+  "publisher": "haswanthtamil",
   "engines": {
-    "vscode": "^1.107.0"
+    "vscode": "^1.80.0"
   },
-  "categories": [
-    "Programming Languages"
-  ],
+  "categories": ["Programming Languages"],
   "contributes": {
     "languages": [
       {
         "id": "kotlin-lite",
         "aliases": ["Kotlin Lite"],
-        "extensions": [".kt"],
+        "extensions": [".kt", ".kts"],
         "configuration": "./language-configuration.json"
       }
     ],
@@ -34,3 +33,4 @@
     ]
   }
 }
+
